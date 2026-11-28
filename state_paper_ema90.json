@@ -4,19 +4,19 @@
     "qty": 1,
     "entry": 1671.357671318056,
     "stop": 1718.05,
-    "best": 1639.55,
+    "best": 1633.75,
     "stop_id": null,
     "opened": 1795797037,
     "placed_stop": 1718.05
   },
-  "last_bar": 1795872600,
+  "last_bar": 1795878000,
   "paper_equity": 58.279985226176116,
   "guard": {
     "peak": 58.62231309761697,
     "halted": false
   },
-  "last_check": 1795877118,
-  "heartbeat": 1795877118,
+  "last_check": 1795878036,
+  "heartbeat": 1795878036,
   "heartbeat_every": 900,
   "equity": 58.279985226176116
 }
