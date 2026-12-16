@@ -9,14 +9,14 @@
     "opened": 1797321640,
     "placed_stop": 1440.8
   },
-  "last_bar": 1797408000,
+  "last_bar": 1797422400,
   "paper_equity": 56.85742342584738,
   "guard": {
     "peak": 57.532170331977966,
     "halted": false
   },
-  "last_check": 1797421519,
-  "heartbeat": 1797421519,
+  "last_check": 1797422425,
+  "heartbeat": 1797422425,
   "heartbeat_every": 900,
   "equity": 56.85742342584738
 }
