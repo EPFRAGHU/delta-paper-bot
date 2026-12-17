@@ -1,22 +1,13 @@
 {
-  "pos": {
-    "side": -1,
-    "qty": 3,
-    "entry": 1454.4749241845282,
-    "stop": 1483.0,
-    "best": 1303.85,
-    "stop_id": null,
-    "opened": 1797244228,
-    "placed_stop": 1483.0
-  },
-  "last_bar": 1797481800,
-  "paper_equity": 62.02854393132017,
+  "pos": null,
+  "last_bar": 1797487200,
+  "paper_equity": 63.55946613683063,
   "guard": {
-    "peak": 62.02854393132017,
+    "peak": 63.55946613683063,
     "halted": false
   },
-  "last_check": 1797486317,
-  "heartbeat": 1797486317,
+  "last_check": 1797487225,
+  "heartbeat": 1797487225,
   "heartbeat_every": 900,
-  "equity": 62.02854393132017
+  "equity": 63.55946613683063
 }
