@@ -1,13 +1,13 @@
 {
   "pos": null,
-  "last_bar": 1797865200,
+  "last_bar": 1797870600,
   "paper_equity": 63.55946613683063,
   "guard": {
     "peak": 63.55946613683063,
     "halted": false
   },
-  "last_check": 1797869723,
-  "heartbeat": 1797869723,
+  "last_check": 1797870626,
+  "heartbeat": 1797870626,
   "heartbeat_every": 900,
   "equity": 63.55946613683063
 }
